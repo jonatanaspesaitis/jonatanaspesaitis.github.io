@@ -1,14 +1,14 @@
 I had a few things on my mind that I wanted to put down on this digital paper, but alas, I settled on the idea of interviewing myself instead.
 
-So here goes something.
+So here we go...
 
 ## What have you been reading lately?
 
-I wish I read more. I never regret reading—or writing, for that matter. I just don’t do either enough.
+I wish I read more. I never regret reading—or writing, for that matter. I just don’t do it enough.
 
-My most recent reads have been *The Three-Body Problem* trilogy, written by a Chinese science-fiction author who explores the consequences of contacting an alien civilization. That’s about as much as I can tell you without ruining the plot.
+My most recent reads have been *The Three-Body Problem* trilogy, written by a Chinese sci-fi author who explores the consequences of contacting an alien civilization. That’s about as much as I can tell you without ruining the plot.
 
-These books get your mind exploring new concepts through different lenses, and if you haven’t had a chance to read something by a Chinese author, give this one a go. Although, be warned, the Chinese love rewriting history—a known issue in this part of the world.
+These books get your mind exploring new concepts through different lenses, and if you haven’t had a chance to read something Asian-coded, give this one a go. Although, be warned, the Chinese love rewriting history—a known issue in this part of the world.
 
 Another beauty of a book (despite its title) has been *How to Get Rich* by Felix Dennis. What a piece! I couldn’t recommend it enough to anyone who has attempted the climb. It’s an anti-self-help book that will have you reaching for a napkin as you reflect on all the horrible things you have done, and that have been done to you, in your pursuit of riches.
 
@@ -22,7 +22,7 @@ I have my wedding ceremony coming up, so I had to abstain from the drink for man
 
 ## Speaking of the knee surgery, what has this whole experience taught you?
 
-The world has little empathy, and nobody knows what a patellar tendon is.
+The world has little empathy and nobody knows what a patellar tendon is.
 
 Movement is living. I hated not being able to walk, and I still get jealous seeing people run without a limp. I’m working on it, though, and I can half-jog for two minutes now (you might laugh, but this is serious progress for me).
 
