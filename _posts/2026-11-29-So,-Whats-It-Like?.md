@@ -8,7 +8,7 @@ I wish I read more. I never regret reading—or writing, for that matter. I just
 
 My most recent reads have been *The Three-Body Problem* trilogy, written by a Chinese sci-fi author who explores the consequences of contacting an alien civilization. That’s about as much as I can tell you without ruining the plot.
 
-These books get your mind exploring new concepts through different lenses, and if you haven’t ventured into Chinese literature before, give this one a go. Although, be warned, the Chinese do love rewriting history—a familiar practice in this part of the world I'm told.
+These books get your mind exploring new concepts through different lenses, and if you haven’t ventured into Chinese literature before, give this one a go. Although, be warned, the Chinese do love rewriting history—a familiar practice in this part of the world. 
 
 Another beauty of a book (despite its title) has been *How to Get Rich* by Felix Dennis. What a piece! I couldn’t recommend it enough to anyone who has attempted the climb. It’s an anti-self-help book that will have you reaching for a napkin as you reflect on all the horrible things you have done, and that have been done to you, in your pursuit of riches.
 
