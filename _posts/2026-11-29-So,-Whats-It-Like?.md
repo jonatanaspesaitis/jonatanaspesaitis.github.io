@@ -1,10 +1,3 @@
-
----
-layout: post
-title: "So, What's It Like?"
-date: 2026-11-29
----
-
 I had a few things on my mind that I wanted to write down on this digital paper, but, alas, I settled on the idea of interviewing myself, and that’s what you’re about to experience.
 
 ## What have you been reading lately?
