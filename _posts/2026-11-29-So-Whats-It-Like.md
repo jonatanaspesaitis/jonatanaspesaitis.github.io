@@ -1,5 +1,5 @@
 
-# An Interview With Myself
+# So, What's It Like?
 
 I had a few things on my mind that I wanted to write down on this digital paper, but alas I settled on the idea of interviewing myself and that’s what you’re about to read.
 
